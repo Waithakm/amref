@@ -1,0 +1,13 @@
+.A{
+background-color: red;
+text-align: center;
+color: white;
+}
+.B{
+    color: blue;
+}
+.table{
+    width: 100px;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
