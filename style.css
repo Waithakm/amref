@@ -11,3 +11,6 @@ color: white;
     border-collapse: collapse;
     margin-top: 20px;
 }
+.s{
+    border-color: red;
+}
